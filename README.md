@@ -1,2 +1,3 @@
 # ForthProject-
-ForthProject  to test git command
+##This ForthProject to test git commands
+###this to learn to use git commands
